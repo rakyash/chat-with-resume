@@ -18,6 +18,8 @@ class Settings(BaseSettings):
     embedding_model: str = "gemini-embedding-001"
     embedding_dimensions: int = 768
     qdrant_collection: str = "resume"
+    llm_model: str = "gemini-3.5-flash-lite"
+    top_k: int = 4
 
 
 @lru_cache
